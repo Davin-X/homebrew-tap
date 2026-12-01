@@ -1,9 +1,9 @@
 class Mergefolders < Formula
   desc "Combine folders without overwriting same-named files"
   homepage "https://github.com/Davin-X/mergefolders"
-  url "https://github.com/Davin-X/mergefolders/releases/download/v0.3.1/mergefolders"
-  version "0.3.1"
-  sha256 "f8a39699ae7bdc9318d4fe6d3e6d912322b01aa89526061d84a9e19591d486c3"
+  url "https://github.com/Davin-X/mergefolders/releases/download/v0.3.2/mergefolders"
+  version "0.3.2"
+  sha256 "acf177a70daaf6357ead2ac9964ed8075347b500c70fe55799a1e343475bfed8"
   license "MIT"
 
   depends_on :macos
