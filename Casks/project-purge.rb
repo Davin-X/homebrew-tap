@@ -20,5 +20,8 @@ cask "project-purge" do
   caveats <<~EOS
     Project Purge is not notarized by Apple, so macOS blocks the first launch.
     Open it once, then choose System Settings > Privacy & Security > Open Anyway.
+
+    If the app or the project-purge command is still blocked, run:
+      xattr -dr com.apple.quarantine "#{appdir}/Project Purge.app"
   EOS
 end
