@@ -1,6 +1,6 @@
 cask "project-purge" do
-  version "0.4.0"
-  sha256 "f874b65d48f777ade402efbb099f39a595771fb86b82362c643b76a9ab7fbf73"
+  version "0.5.0"
+  sha256 "7c767512960af5c54e459881b95f4205019100a1010c00e63f4894266cbec7d0"
 
   url "https://github.com/Davin-X/project-purge/releases/download/v#{version}/ProjectPurge.dmg"
   name "Project Purge"
